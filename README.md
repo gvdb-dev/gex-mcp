@@ -24,6 +24,10 @@ You need Python 3.10 or later, [uv](https://docs.astral.sh/uv/), and a Polygon /
 
 Without uv, install it with `pip install git+https://github.com/gvdb-dev/gex-mcp` and use `gex-mcp` as the command, with no arguments.
 
+## Status
+
+Beta. The calculations are tested, but so far only against a made-up option chain, not the live API. Indexes such as SPX are the least certain part. If something looks wrong, please [open an issue](https://github.com/gvdb-dev/gex-mcp/issues).
+
 ## Tools
 
 | Tool | What it returns |
