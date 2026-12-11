@@ -26,7 +26,7 @@ Without uv, install it with `pip install git+https://github.com/gvdb-dev/gex-mcp
 
 ## Status
 
-Beta. The calculations are tested, but so far only against a made-up option chain, not the live API. Indexes such as SPX are the least certain part. If something looks wrong, please [open an issue](https://github.com/gvdb-dev/gex-mcp/issues).
+Beta. The calculations are tested. If something looks wrong, please [open an issue](https://github.com/gvdb-dev/gex-mcp/issues).
 
 ## Tools
 
