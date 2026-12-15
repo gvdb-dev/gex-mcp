@@ -1,5 +1,7 @@
 # gex-mcp
 
+[![PyPI](https://img.shields.io/pypi/v/gex-mcp)](https://pypi.org/project/gex-mcp/)
+
 Options gamma exposure (GEX) for AI agents. An [MCP](https://modelcontextprotocol.io) server that turns a live option chain into gamma walls, the gamma flip, gamma max pain, pin zones and the gamma regime, so you can ask "where are the gamma walls in SPY this week?" and get numbers computed from the chain, not recalled.
 
 It works with Claude Desktop, Cursor and any other MCP client, and the same tools are available for LangChain. You bring your own [Polygon.io](https://polygon.io) (now Massive) API key.
@@ -15,14 +17,14 @@ You need Python 3.10 or later, [uv](https://docs.astral.sh/uv/), and a Polygon /
   "mcpServers": {
     "gex": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/gvdb-dev/gex-mcp", "gex-mcp"],
+      "args": ["gex-mcp"],
       "env": { "POLYGON_API_KEY": "your-key" }
     }
   }
 }
 ```
 
-Without uv, install it with `pip install git+https://github.com/gvdb-dev/gex-mcp` and use `gex-mcp` as the command, with no arguments.
+Without uv, install it with `pip install gex-mcp` and use `gex-mcp` as the command, with no arguments.
 
 ## Status
 
@@ -42,7 +44,7 @@ The last two need no API key. The first two also say what they were computed fro
 ## LangChain
 
 ```bash
-pip install "gex-mcp[langchain] @ git+https://github.com/gvdb-dev/gex-mcp"
+pip install "gex-mcp[langchain]"
 ```
 
 ```python
