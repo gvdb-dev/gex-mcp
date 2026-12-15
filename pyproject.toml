@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gex-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server that gives AI agents options gamma exposure (GEX): gamma walls, the gamma flip, pin zones and strike profiles, from your own Polygon.io (Massive) key."
 readme = "README.md"
 license = "Apache-2.0"
