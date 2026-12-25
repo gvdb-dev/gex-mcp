@@ -82,6 +82,13 @@ The tests use a made-up option chain and a fake API, so they need no key or netw
 
 This project is not affiliated with Polygon.io or Massive.
 
+## Related
+
+- [gexkit](https://github.com/gvdb-dev/gexkit): the same levels as plain Python functions
+- [polygon-flatfiles](https://github.com/gvdb-dev/polygon-flatfiles): Polygon flat files to Parquet
+
+More open source from gvdb: [gvdb.dev/open-source](https://gvdb.dev/open-source/).
+
 ## License
 
 Apache 2.0. If you redistribute this or build on it, keep the [NOTICE](NOTICE) file with it.
